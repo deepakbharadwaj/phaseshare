@@ -7,7 +7,7 @@ name = "phaseshare"
 version = "0.1.0"
 description = "Three-phase-aware, max-min fair current allocation for EV charging sites with nested panel limits, minimum-current admission and phase-rotation advice."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Deepak Bharadwaj" }]
 keywords = ["ev-charging", "load-management", "three-phase", "max-min-fairness", "smart-charging", "ocpp"]

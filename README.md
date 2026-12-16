@@ -10,7 +10,7 @@ that no phase of any node is overloaded, every vehicle that charges gets at leas
 minimum current its charger needs, and the remaining capacity is shared by weighted
 max-min fairness. Each setpoint comes with the name of the constraint that limited it.
 
-Pure Python, no dependencies, Python 3.9 or later.
+Pure Python, no dependencies, Python 3.10 or later.
 
 ```
 $ phaseshare simulate examples/parkade.json --compare
