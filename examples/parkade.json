@@ -1,0 +1,249 @@
+{
+  "voltage": 230,
+  "current_step": 1,
+  "nodes": [
+    {
+      "id": "service",
+      "limit": [
+        63,
+        63,
+        63
+      ],
+      "max_power_kw": 40
+    },
+    {
+      "id": "panel-P1",
+      "parent": "service",
+      "limit": [
+        50,
+        50,
+        50
+      ],
+      "max_imbalance": 20
+    },
+    {
+      "id": "panel-P2",
+      "parent": "service",
+      "limit": [
+        40,
+        40,
+        40
+      ]
+    }
+  ],
+  "evses": [
+    {
+      "id": "P1-01",
+      "node": "panel-P1",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P1-02",
+      "node": "panel-P1",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P1-03",
+      "node": "panel-P1",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P1-04",
+      "node": "panel-P1",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P1-05",
+      "node": "panel-P1",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P1-06",
+      "node": "panel-P1",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P1-07",
+      "node": "panel-P1",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P1-08",
+      "node": "panel-P1",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P2-01",
+      "node": "panel-P2",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P2-02",
+      "node": "panel-P2",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P2-03",
+      "node": "panel-P2",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P2-04",
+      "node": "panel-P2",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P2-05",
+      "node": "panel-P2",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    },
+    {
+      "id": "P2-06",
+      "node": "panel-P2",
+      "max_current": 32,
+      "min_current": 6,
+      "rotation": "L1L2L3"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "car-P1-01",
+      "evse": "P1-01",
+      "vehicle_phases": 1,
+      "max_current": 16,
+      "energy_needed_kwh": 40,
+      "arrival": "2026-03-02T17:38:00Z",
+      "departure": "2026-03-03T07:20:00Z"
+    },
+    {
+      "id": "car-P1-02",
+      "evse": "P1-02",
+      "vehicle_phases": 3,
+      "max_current": 16,
+      "energy_needed_kwh": 12,
+      "arrival": "2026-03-02T19:29:00Z",
+      "departure": "2026-03-03T06:37:00Z"
+    },
+    {
+      "id": "car-P1-03",
+      "evse": "P1-03",
+      "vehicle_phases": 1,
+      "max_current": 16,
+      "energy_needed_kwh": 40,
+      "arrival": "2026-03-02T18:47:00Z",
+      "departure": "2026-03-03T06:38:00Z",
+      "priority": 1
+    },
+    {
+      "id": "car-P1-04",
+      "evse": "P1-04",
+      "vehicle_phases": 1,
+      "max_current": 32,
+      "energy_needed_kwh": 50,
+      "arrival": "2026-03-02T19:24:00Z",
+      "departure": "2026-03-03T06:45:00Z"
+    },
+    {
+      "id": "car-P1-05",
+      "evse": "P1-05",
+      "vehicle_phases": 3,
+      "max_current": 32,
+      "energy_needed_kwh": 12,
+      "arrival": "2026-03-02T17:15:00Z",
+      "departure": "2026-03-03T07:43:00Z"
+    },
+    {
+      "id": "car-P1-07",
+      "evse": "P1-07",
+      "vehicle_phases": 3,
+      "max_current": 16,
+      "energy_needed_kwh": 40,
+      "arrival": "2026-03-02T17:34:00Z",
+      "departure": "2026-03-03T07:07:00Z"
+    },
+    {
+      "id": "car-P1-08",
+      "evse": "P1-08",
+      "vehicle_phases": 1,
+      "max_current": 16,
+      "energy_needed_kwh": 40,
+      "arrival": "2026-03-02T18:18:00Z",
+      "departure": "2026-03-03T07:41:00Z"
+    },
+    {
+      "id": "car-P2-01",
+      "evse": "P2-01",
+      "vehicle_phases": 1,
+      "max_current": 32,
+      "energy_needed_kwh": 50,
+      "arrival": "2026-03-02T17:48:00Z",
+      "departure": "2026-03-03T07:17:00Z"
+    },
+    {
+      "id": "car-P2-02",
+      "evse": "P2-02",
+      "vehicle_phases": 1,
+      "max_current": 32,
+      "energy_needed_kwh": 50,
+      "arrival": "2026-03-02T17:15:00Z",
+      "departure": "2026-03-03T07:49:00Z"
+    },
+    {
+      "id": "car-P2-03",
+      "evse": "P2-03",
+      "vehicle_phases": 3,
+      "max_current": 32,
+      "energy_needed_kwh": 25,
+      "arrival": "2026-03-02T18:20:00Z",
+      "departure": "2026-03-03T07:29:00Z"
+    },
+    {
+      "id": "car-P2-04",
+      "evse": "P2-04",
+      "vehicle_phases": 1,
+      "max_current": 16,
+      "energy_needed_kwh": 40,
+      "arrival": "2026-03-02T17:46:00Z",
+      "departure": "2026-03-03T07:59:00Z"
+    },
+    {
+      "id": "car-P2-05",
+      "evse": "P2-05",
+      "vehicle_phases": 3,
+      "max_current": 32,
+      "energy_needed_kwh": 40,
+      "arrival": "2026-03-02T19:06:00Z",
+      "departure": "2026-03-03T07:13:00Z"
+    }
+  ],
+  "simulation": {
+    "start": "2026-03-02T17:00:00Z",
+    "end": "2026-03-03T08:30:00Z"
+  }
+}

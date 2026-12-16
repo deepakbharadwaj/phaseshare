@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phaseshare"
+version = "0.1.0"
+description = "Three-phase-aware, max-min fair current allocation for EV charging sites with nested panel limits, minimum-current admission and phase-rotation advice."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Deepak Bharadwaj" }]
+keywords = ["ev-charging", "load-management", "three-phase", "max-min-fairness", "smart-charging", "ocpp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/deepakbharadwaj/phaseshare"
+
+[project.scripts]
+phaseshare = "phaseshare.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
